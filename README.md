@@ -127,7 +127,7 @@ c) Professional Services: One-time setup, KB migration, and custom integration f
 Projection: Acquiring 50 MSPs (averaging 50 tenants each) at $2,000/month ARR each = $1.2 Million Annual Recurring Revenue (ARR) with ~85% gross margins.
 
 ### 15. SetUp and QuickStart:
-a) Instructions for using Demonstration Python script, Full-Setup Platform are posted in the directory folder (https://github.com/andrzimin72/Intelligent-Ticket-Triage-and-Enrichment-Agent/tree/main/docs).
+a) Instructions for using Demonstration Python script, Full-Setup Platform are posted in the directory folder (https://github.com/andrzimin72/Intelligent-Ticket-Triage-and-Enrichment-Agent/tree/main/docs/).
 
 b) For deeper technical details, refer to the companion documents in the directory folder docs/:
 - High Architecture, C4 Models and Network Infrastructure (docs/architecture/);
